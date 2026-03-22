@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+mask_detector.h5
+*.h5
